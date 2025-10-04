@@ -1,0 +1,2 @@
+# cryptobuddy
+CryptoBuddy AI chatbot
